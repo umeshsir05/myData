@@ -119,7 +119,7 @@ const VAULT_DATA = [
         ]
     },
 
-    // 4. TEACHING & SCHOOL (GLD / CBSE)
+    // 4. TEACHING & SCHOOL (GLD / CBSE osis)
     {
         category: "Teaching & School",
         icon: "🎓",
@@ -127,6 +127,8 @@ const VAULT_DATA = [
         fields: [
             { label: "CBSE Registration", value: "T24002736399" },
             { label: "CBSE Teacher ID", value: "2736399" },
+{ label: "CBSE OSIS ID", value: "OS_2736399" },
+{ label: "CBSE OSIS ID pwd", value: "Umesh8920@" },
             { label: "Joining Date", value: "01 July 2020" },
             { label: "UDISE Teacher ID", value: "TP36458229" },
              { label: "CG TET 2024", value: "PASS" },
