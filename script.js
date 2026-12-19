@@ -50,7 +50,7 @@ const VAULT_DATA = [
         fields: [
             { label: "IPPB Bank MPIN", value: "7524" },
             { label: "UPI Reference", value: "S750998-M9705-H7520" },
-            { label: "Security Codes", value: "S-9769G-4954M-4025 K-8920 H-5256 P-0467" },
+            { label: "Security Codes", value: "S-9769H-4782 P-0467" },
             { label: "Mpass", value: "1997" }
         ]
     },
