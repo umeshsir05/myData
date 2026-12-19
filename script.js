@@ -10,8 +10,8 @@ const VAULT_DATA = [
         title: "HDFC Bank & NetBanking",
         fields: [
             { label: "Customer ID", value: "184576100" },
-            { label: "Login PIN", value: "7586" },
-            { label: "NetBanking Pwd", value: "Umesh8924@" },
+            { label: "Login PIN", value: "7587" },
+            { label: "NetBanking Pwd", value: "Umesh8724@" },
             { label: "App Password", value: "Umesh7589@" },
             { label: "UPI PIN", value: "7520" },
             { label: "CKYC Number", value: "60085311089196" }
