@@ -175,7 +175,7 @@ const VAULT_DATA = [
             { label: "EPF UAN", value: "101932478771" },
             { label: "EPF Password", value: "Umesh8927#" },
             { label: "ESIC No", value: "5919200119" },
-            { label: "ESIC Password", value: "Umesh89@" }
+            { label: "ESIC Password", value: "Umesh88@" }
         ]
     },
     {
