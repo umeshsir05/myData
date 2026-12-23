@@ -97,7 +97,7 @@ const VAULT_DATA = [
         icon: "✉️",
         title: "Primary Emails (1 - 6)",
         fields: [
-            { label: "1. ukbanjare05@gmail.com", value: "Umesh891926@" },
+            { label: "1. ukbanjare05@gmail.com", value: "Umesh891927@" },
             { label: "2. ukbanjare1989@gmail.com", value: "ukb1989*20" },
             { label: "3. ubanjare702@gmail.com", value: "Umesh199720#" },
             { label: "4. umeshbanjare89@yahoo.com", value: "umesh89#yahoo" },
